@@ -1,1 +1,0 @@
-# ITAI-2277-Artificial-Intel-Resource-Ref-Portfolio-JoseMoreno
