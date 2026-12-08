@@ -1,13 +1,15 @@
-# ITAI 2277 — Artificial Intelligence Applications Portfolio
+[README.md](https://github.com/user-attachments/files/36049770/README.md)
+
+# ITAI 2277 — Artificial Intelligence (AI) Resources & References Portfolio
 
 ## PinkMap | Houston Traffic-Aware Route Explorer
 
-This repository organizes my coursework and the PinkMap team project across **Phases 01–04** of ITAI 2277. The work progressed from project planning and early datasets to an experimental traffic-delay model and an interactive navigation prototype.
+This repository organizes my coursework and the PinkMap team project across **Phases 01–05** of ITAI 2277. The work progressed from project planning and early datasets to an experimental traffic-delay model and an interactive navigation prototype.
 
 **Student:** José Moreno  
 **Team:** Phu Nguyen, José Moreno, Mary Nyando Balemba, Christian Mpabuka  
 **Project:** PinkMap  
-**Course:** ITAI 2277 — Artificial Intelligence Applications  
+**Course:** ITAI 2277 — Artificial Intelligence (AI) Resources & References  
 **Term:** Fall 2026
 
 ## Portfolio contents
@@ -18,6 +20,7 @@ This repository organizes my coursework and the PinkMap team project across **Ph
 | [02 — Data Pipeline and EDA](Phase-02-Data-Pipeline-and-EDA/) | Weeks 4–6: collection, cleaning, feature engineering, exploratory analysis | Team presentation, project journal, early notebook, extracted location dataset |
 | [03 — Working AI Model](Phase-03-Working-AI-Model/) | Weeks 7–10: training and evaluation | Team presentation, repository/demo links, documented model results and limitations |
 | [04 — Application, Integration and Deployment Preparation](Phase-04-Application-Integration-and-Deployment/) | Weeks 11–13: web prototype, integration, testing, deployment planning | Phase 4 team presentation and milestone summary |
+| [05 — Final Project Delivery](Phase-5-Final-Capstone/) | Weeks 14–16: final presentation and project package | Final presentation (PowerPoint and PDF), repository snapshot, and project links |
 
 Each phase has its own `README.md` explaining the milestone, what was submitted, skills practiced, and the distinction between my documented individual work and team accomplishments.
 
@@ -34,7 +37,11 @@ The links above were supplied during the project. They may represent a different
 
 ## Status of final capstone deliverables
 
-**Not yet included.** The final capstone materials are pending receipt from teammates and will be added later as a separate section. This portfolio package intentionally contains **only Phases 01–04**.
+**Included.** Phase 05 contains the final team presentation (PowerPoint and PDF), a downloadable snapshot of the PinkMap team repository, and project links. The presentation recording is not included in this portfolio repository.
+
+## Portfolio presentation
+
+- [Five-slide individual portfolio PDF](Pf_JoseMoreno_ITAI_2277.pdf) — prepared for the AI Applications Portfolio Assignment.
 
 ## Notes on evidence and attribution
 
@@ -43,11 +50,8 @@ The links above were supplied during the project. They may represent a different
 - Phase 04 presentation claims about 50-route automated collection are reported as team presentation claims; continuous operation on all 50 routes has not been independently verified here.
 - No live API credentials should be committed. Review any newly added code, notebooks, screenshots, or configuration files before publishing.
 
-## Uploading to GitHub
+## Repository use
 
-1. Create a new GitHub repository (for example, `ITAI-2277-AI-Portfolio`).
-2. Extract the ZIP package, then upload the **contents** of the `ITAI-2277-AI-Portfolio` folder to the repository root, preserving the folder structure.
-3. Commit the files. GitHub will display this `README.md` as the portfolio home page.
-4. Add the final capstone deliverables later, once the team shares them and their content has been reviewed.
+This repository contains Phases 01–05 and the individual five-slide portfolio PDF. To publish an updated snapshot, upload the extracted files and folders to the root of the public GitHub repository, preserving their paths. Do not upload the outer ZIP expecting GitHub to extract it.
 
 **License:** No license is granted by this portfolio package; team and third-party materials retain their respective ownership and terms.
