@@ -1,5 +1,0 @@
-GitHub Repository:
-https://github.com/phunguyenm/PinkMap
-
-Live Demo:
-https: //phunguyenm.github.io/PinkMap/PinkMap_App.html
