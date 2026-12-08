@@ -1,0 +1,2 @@
+PinkMap team source repository: https://github.com/phunguyenm/PinkMap
+PinkMap live demo: https://phunguyenm.github.io/PinkMap/PinkMap_App.html
